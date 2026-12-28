@@ -88,7 +88,7 @@ RUN ["go", "build", "-ldflags=-s -w", "-o", "/home/nonroot/hfdownloader", "./cmd
 # Runtime filesystem: Wolfi packages installed into /rootfs. Runs on the
 # target platform (emulated for cross-arch builds; only apk and busybox run).
 # =============================================================================
-FROM cgr.dev/chainguard/wolfi-base:latest@sha256:833c48f1faf32c90e6f9501a2410a9aa28ceb2c594102edd4470053c30efa089 AS rootfs
+FROM cgr.dev/chainguard/wolfi-base:latest@sha256:0832f44406b8c9adac5783a829e2cae1daa7a7f32f56e61135f13151995385fc AS rootfs
 
 # Change it to force packages to be fetched again (e.g. for a new Wolfi fix).
 ARG APK_CACHE_BUST=0
