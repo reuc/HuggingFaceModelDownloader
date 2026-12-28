@@ -65,7 +65,7 @@
 # Published, signed and SLSA-attested by github.com/reuc/wolfi-polyglot; verify
 # with: gh attestation verify oci://<image>@<digest> -R reuc/wolfi-polyglot
 # =============================================================================
-FROM --platform=$BUILDPLATFORM docker.io/reuc/wolfi-polyglot:20261216-distroless@sha256:795cd866bffde526cd9b27ecbe7149a6c7bd7191d58a4b18321691dda52e8094 AS build
+FROM --platform=$BUILDPLATFORM docker.io/reuc/wolfi-polyglot:20261224-distroless@sha256:91f8d74d7154e0f4ea25993b5bce692ae22d285aa5f3d87adb65fb0d6ace2b3c AS build
 
 ARG TARGETOS
 ARG TARGETARCH
